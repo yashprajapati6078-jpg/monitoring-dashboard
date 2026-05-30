@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-slate-50 text-slate-800 transition-colors duration-300;
+  }
+  
+  body.dark {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-800 rounded-full transition-colors duration-200;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-700;
+}
+
+/* Premium UI Utilities */
+.glass-card {
+  @apply bg-white/70 dark:bg-slate-900/60 backdrop-blur-md border border-slate-200/50 dark:border-slate-800/40 rounded-xl transition-all duration-300;
+}
+
+.glass-card:hover {
+  @apply border-slate-300/80 dark:border-slate-700/60 shadow-lg;
+}
+
+/* Subtle Shimmer Hover Effect */
+.shimmer-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-hover::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.08) 20%,
+    rgba(255, 255, 255, 0.15) 60%,
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: none;
+}
+
+.dark .shimmer-hover:hover::after {
+  left: 150%;
+  transition: all 0.75s ease-in-out;
+}
+
+/* Customized Recharts Styling overrides */
+.recharts-default-tooltip {
+  @apply !bg-slate-900/90 !border-slate-800 !rounded-lg !shadow-xl !backdrop-blur-md !text-slate-100 !px-3 !py-2 !text-xs;
+}
+
+.recharts-tooltip-item-name,
+.recharts-tooltip-item-value {
+  @apply !text-slate-200;
+}
+
+/* Pulse animation helper */
+@keyframes double-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.7;
+  }
+}
+
+.pulse-green {
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  animation: double-pulse 2s infinite ease-in-out;
+}
+
+.pulse-amber {
+  box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7);
+  animation: double-pulse 2s infinite ease-in-out;
+}

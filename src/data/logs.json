@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "candidate": "John Doe",
+    "violation": "Tab Switching",
+    "description": "Candidate switched browser tab to an external search page",
+    "timestamp": "2026-05-28 09:15 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 2,
+    "candidate": "Sarah Smith",
+    "violation": "No Face Detected",
+    "description": "Face not detected for 30 seconds",
+    "timestamp": "2026-05-28 09:30 AM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 3,
+    "candidate": "Alex Johnson",
+    "violation": "Mobile Phone Detected",
+    "description": "Smart device identified in camera feed",
+    "timestamp": "2026-05-28 10:05 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 4,
+    "candidate": "Emily Brown",
+    "violation": "Multiple Faces Detected",
+    "description": "Secondary face detected in background workspace",
+    "timestamp": "2026-05-28 11:20 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 5,
+    "candidate": "John Doe",
+    "violation": "Camera Disabled",
+    "description": "System webcam feed was interrupted or stopped by candidate",
+    "timestamp": "2026-05-28 12:45 PM",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 6,
+    "candidate": "Sarah Smith",
+    "violation": "Suspicious Activity",
+    "description": "Candidate repeatedly looking away from screen",
+    "timestamp": "2026-05-28 02:15 PM",
+    "severity": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 7,
+    "candidate": "Alex Johnson",
+    "violation": "Tab Switching",
+    "description": "Candidate navigated out of assessment browser window",
+    "timestamp": "2026-05-28 03:40 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 8,
+    "candidate": "Emily Brown",
+    "violation": "No Face Detected",
+    "description": "Left frame for 15 seconds",
+    "timestamp": "2026-05-28 04:10 PM",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 9,
+    "candidate": "John Doe",
+    "violation": "Suspicious Activity",
+    "description": "Constant whispering detected in audio feed",
+    "timestamp": "2026-05-28 05:00 PM",
+    "severity": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 10,
+    "candidate": "Sarah Smith",
+    "violation": "Multiple Faces Detected",
+    "description": "Another person observed looking at the screen",
+    "timestamp": "2026-05-28 05:45 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 11,
+    "candidate": "Alex Johnson",
+    "violation": "Camera Disabled",
+    "description": "Webcam blocked using physical shutter",
+    "timestamp": "2026-05-29 08:30 AM",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 12,
+    "candidate": "Emily Brown",
+    "violation": "Tab Switching",
+    "description": "Switched tabs during coding assessment section",
+    "timestamp": "2026-05-29 09:00 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 13,
+    "candidate": "John Doe",
+    "violation": "Mobile Phone Detected",
+    "description": "Object detected matching a smartphone outline",
+    "timestamp": "2026-05-29 09:45 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 14,
+    "candidate": "Sarah Smith",
+    "violation": "Suspicious Activity",
+    "description": "Using shortcuts to attempt copy-paste text operation",
+    "timestamp": "2026-05-29 10:15 AM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 15,
+    "candidate": "Alex Johnson",
+    "violation": "No Face Detected",
+    "description": "Candidate webcam feed went completely dark",
+    "timestamp": "2026-05-29 11:30 AM",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 16,
+    "candidate": "Emily Brown",
+    "violation": "Mobile Phone Detected",
+    "description": "Candidate holds up a phone to photograph screen",
+    "timestamp": "2026-05-29 12:15 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 17,
+    "candidate": "John Doe",
+    "violation": "No Face Detected",
+    "description": "Candidate leaned completely out of webcam view range",
+    "timestamp": "2026-05-29 01:45 PM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 18,
+    "candidate": "Sarah Smith",
+    "violation": "Tab Switching",
+    "description": "Switched to secondary system window for 5s",
+    "timestamp": "2026-05-29 02:10 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 19,
+    "candidate": "Alex Johnson",
+    "violation": "Suspicious Activity",
+    "description": "Candidate talking into a collar microphone",
+    "timestamp": "2026-05-29 03:00 PM",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 20,
+    "candidate": "Emily Brown",
+    "violation": "Camera Disabled",
+    "description": "Webcam permissions revoked by candidate browser settings",
+    "timestamp": "2026-05-29 04:30 PM",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 21,
+    "candidate": "John Doe",
+    "violation": "Multiple Faces Detected",
+    "description": "A second individual spotted standing directly behind candidate",
+    "timestamp": "2026-05-29 05:15 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 22,
+    "candidate": "Sarah Smith",
+    "violation": "Mobile Phone Detected",
+    "description": "Device spotted in reflection of candidate glasses",
+    "timestamp": "2026-05-29 05:50 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 23,
+    "candidate": "Alex Johnson",
+    "violation": "Tab Switching",
+    "description": "Switched browser tab for the third time",
+    "timestamp": "2026-05-29 06:10 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 24,
+    "candidate": "Emily Brown",
+    "violation": "Suspicious Activity",
+    "description": "Looking down toward lap repeatedly during exam session",
+    "timestamp": "2026-05-29 06:40 PM",
+    "severity": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 25,
+    "candidate": "John Doe",
+    "violation": "No Face Detected",
+    "description": "Webcam image capture resulted in empty room check",
+    "timestamp": "2026-05-29 07:20 PM",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 26,
+    "candidate": "Sarah Smith",
+    "violation": "Camera Disabled",
+    "description": "Video stream disconnected",
+    "timestamp": "2026-05-29 08:05 PM",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 27,
+    "candidate": "Alex Johnson",
+    "violation": "Multiple Faces Detected",
+    "description": "Multiple faces detected for short duration during page reload",
+    "timestamp": "2026-05-29 08:45 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 28,
+    "candidate": "Emily Brown",
+    "violation": "Tab Switching",
+    "description": "Switched to desktop workspace search folder",
+    "timestamp": "2026-05-29 09:10 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 29,
+    "candidate": "John Doe",
+    "violation": "Suspicious Activity",
+    "description": "Using dual monitor setup to search external documents",
+    "timestamp": "2026-05-29 09:30 PM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 30,
+    "candidate": "Sarah Smith",
+    "violation": "No Face Detected",
+    "description": "Webcam feed lost for 45s due to candidate leaving desk",
+    "timestamp": "2026-05-29 10:15 PM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 31,
+    "candidate": "John Doe",
+    "violation": "Tab Switching",
+    "description": "Candidate switched browser tab",
+    "timestamp": "2026-05-30 08:15 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 32,
+    "candidate": "Sarah Smith",
+    "violation": "Multiple Faces Detected",
+    "description": "Two distinct faces detected in direct camera vision",
+    "timestamp": "2026-05-30 08:40 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 33,
+    "candidate": "Alex Johnson",
+    "violation": "No Face Detected",
+    "description": "Camera feed returns only black pixels",
+    "timestamp": "2026-05-30 09:00 AM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 34,
+    "candidate": "Emily Brown",
+    "violation": "Mobile Phone Detected",
+    "description": "Typing on phone under screen level",
+    "timestamp": "2026-05-30 09:15 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 35,
+    "candidate": "John Doe",
+    "violation": "Camera Disabled",
+    "description": "Candidate system camera hardware shut down",
+    "timestamp": "2026-05-30 09:30 AM",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 36,
+    "candidate": "Sarah Smith",
+    "violation": "Suspicious Activity",
+    "description": "Repeated eye movements away from application boundary",
+    "timestamp": "2026-05-30 09:40 AM",
+    "severity": "Low",
+    "status": "Open"
+  },
+  {
+    "id": 37,
+    "candidate": "Alex Johnson",
+    "violation": "Tab Switching",
+    "description": "Navigated to chat communication tool",
+    "timestamp": "2026-05-30 09:50 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 38,
+    "candidate": "Emily Brown",
+    "violation": "No Face Detected",
+    "description": "Webcam view blocked by sticky note",
+    "timestamp": "2026-05-30 10:00 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 39,
+    "candidate": "John Doe",
+    "violation": "Multiple Faces Detected",
+    "description": "Second person sitting next to candidate pointing at screen",
+    "timestamp": "2026-05-30 10:05 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 40,
+    "candidate": "Sarah Smith",
+    "violation": "Mobile Phone Detected",
+    "description": "Candidate using smartphone camera to snap workspace pictures",
+    "timestamp": "2026-05-30 10:10 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 41,
+    "candidate": "Alex Johnson",
+    "violation": "Camera Disabled",
+    "description": "Camera source disconnected from system",
+    "timestamp": "2026-05-30 10:15 AM",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 42,
+    "candidate": "Emily Brown",
+    "violation": "Suspicious Activity",
+    "description": "External monitor plugged into display interface",
+    "timestamp": "2026-05-30 10:20 AM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 43,
+    "candidate": "John Doe",
+    "violation": "Tab Switching",
+    "description": "Attempted to open console devtools window",
+    "timestamp": "2026-05-30 10:25 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 44,
+    "candidate": "Sarah Smith",
+    "violation": "No Face Detected",
+    "description": "Candidate absent from system screen area for 60s",
+    "timestamp": "2026-05-30 10:30 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 45,
+    "candidate": "Alex Johnson",
+    "violation": "Multiple Faces Detected",
+    "description": "Adviser detected in webcam view assisting candidate",
+    "timestamp": "2026-05-30 10:32 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 46,
+    "candidate": "Emily Brown",
+    "violation": "Suspicious Activity",
+    "description": "Persistent speaking or reading questions aloud",
+    "timestamp": "2026-05-30 10:35 AM",
+    "severity": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 47,
+    "candidate": "John Doe",
+    "violation": "Mobile Phone Detected",
+    "description": "Phone used as flashlight reflected in eyes",
+    "timestamp": "2026-05-30 10:38 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 48,
+    "candidate": "Sarah Smith",
+    "violation": "Camera Disabled",
+    "description": "Physical camera unplugged while coding",
+    "timestamp": "2026-05-30 10:40 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 49,
+    "candidate": "Alex Johnson",
+    "violation": "Tab Switching",
+    "description": "Browser tab switched to code documentation site",
+    "timestamp": "2026-05-30 10:45 AM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 50,
+    "candidate": "Emily Brown",
+    "violation": "No Face Detected",
+    "description": "Webcam view blocked entirely",
+    "timestamp": "2026-05-30 10:48 AM",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 51,
+    "candidate": "John Doe",
+    "violation": "Suspicious Activity",
+    "description": "Unusual input speed resembling script execution paste",
+    "timestamp": "2026-05-30 10:50 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 52,
+    "candidate": "Sarah Smith",
+    "violation": "Multiple Faces Detected",
+    "description": "Two people visible on camera workspace screen",
+    "timestamp": "2026-05-30 10:51 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 53,
+    "candidate": "Alex Johnson",
+    "violation": "Mobile Phone Detected",
+    "description": "Smart device in active view of user hand",
+    "timestamp": "2026-05-30 10:52 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 54,
+    "candidate": "Emily Brown",
+    "violation": "Camera Disabled",
+    "description": "Webcam disabled via operating system settings",
+    "timestamp": "2026-05-30 10:53 AM",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 55,
+    "candidate": "John Doe",
+    "violation": "No Face Detected",
+    "description": "Candidate left desk area during evaluation window",
+    "timestamp": "2026-05-30 10:54 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 56,
+    "candidate": "Sarah Smith",
+    "violation": "Tab Switching",
+    "description": "Tab switching to chat messaging application",
+    "timestamp": "2026-05-30 10:55 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 57,
+    "candidate": "Alex Johnson",
+    "violation": "Suspicious Activity",
+    "description": "Attempted to plug in secondary keyboard controller",
+    "timestamp": "2026-05-30 10:56 AM",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 58,
+    "candidate": "Emily Brown",
+    "violation": "Multiple Faces Detected",
+    "description": "Proctor caught someone sitting close and pointing",
+    "timestamp": "2026-05-30 10:56 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 59,
+    "candidate": "John Doe",
+    "violation": "Mobile Phone Detected",
+    "description": "Holding mobile phone directly to scan code canvas",
+    "timestamp": "2026-05-30 10:57 AM",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 60,
+    "candidate": "Sarah Smith",
+    "violation": "Suspicious Activity",
+    "description": "Admin flagged suspicious movement around candidate room",
+    "timestamp": "2026-05-30 10:58 AM",
+    "severity": "Low",
+    "status": "Resolved"
+  }
+]
